@@ -1,0 +1,304 @@
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18
+
+📨 Sent to +91 85910 25231 → {'status': 'queued'}
+📨 Sent to +91 83559 27151 → {'status': 'queued'}
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18
+
+📨 Sent to +91 85910 25231 → {'status': 'queued'}
+📨 Sent to +91 83559 27151 → {'status': 'queued'}
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18
+
+📨 Sent to +91 85910 25231 → {'status': 'queued'}
+📨 Sent to +91 83559 27151 → {'status': 'queued'}
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18
+
+📨 Sent to +91 85910 25231 → {'status': 'queued'}
+📨 Sent to +91 83559 27151 → {'status': 'queued'}
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18
+
+❌ Failed to send to +91 85910 25231: HTTPConnectionPool(host='localhost', port=3000): Max retries exceeded with url: /send (Caused by NewConnectionError("HTTPConnection(host='localhost', port=3000): Failed to establish a new connection: [Errno 61] Connection refused"))
+❌ Failed to send to +91 83559 27151: HTTPConnectionPool(host='localhost', port=3000): Max retries exceeded with url: /send (Caused by NewConnectionError("HTTPConnection(host='localhost', port=3000): Failed to establish a new connection: [Errno 61] Connection refused"))
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18
+
+🧪 DRY RUN → would send to +91 85910 25231
+🧪 DRY RUN → would send to +91 83559 27151
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18
+
+🧪 DRY RUN → would send to +91 85910 25231
+🧪 DRY RUN → would send to +91 83559 27151
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18
+
+❌ Failed to send to +91 85910 25231: HTTPConnectionPool(host='localhost', port=3000): Max retries exceeded with url: /send (Caused by NewConnectionError("HTTPConnection(host='localhost', port=3000): Failed to establish a new connection: [Errno 61] Connection refused"))
+❌ Failed to send to +91 83559 27151: HTTPConnectionPool(host='localhost', port=3000): Max retries exceeded with url: /send (Caused by NewConnectionError("HTTPConnection(host='localhost', port=3000): Failed to establish a new connection: [Errno 61] Connection refused"))
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18
+
+📨 Sent to +91 85910 25231 → {'status': 'queued'}
+📨 Sent to +91 83559 27151 → {'status': 'queued'}
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18
+
+📨 Sent to +91 85910 25231 → {'status': 'queued'}
+📨 Sent to +91 83559 27151 → {'status': 'queued'}
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18
+
+📨 Sent to +91 85910 25231 → {'status': 'queued'}
+📨 Sent to +91 83559 27151 → {'status': 'queued'}
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18
+
+📨 Sent to +91 85910 25231 → {'status': 'queued'}
+📨 Sent to +91 83559 27151 → {'status': 'queued'}
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18
+
+📨 Sent to +91 85910 25231 → {'error': 'WhatsApp not ready'}
+📨 Sent to +91 83559 27151 → {'error': 'WhatsApp not ready'}
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18
+
+📨 Sent to +91 85910 25231 → {'status': 'queued'}
+📨 Sent to +91 83559 27151 → {'status': 'queued'}
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18
+
+📨 Sent to +91 85910 25231 → {'status': 'queued'}
+📨 Sent to +91 83559 27151 → {'status': 'queued'}
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18
+
+📨 Sent to +91 85910 25231 → {'status': 'queued'}
+📨 Sent to +91 83559 27151 → {'status': 'queued'}
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18
+
+❌ Failed to send to +91 85910 25231: HTTPConnectionPool(host='localhost', port=3000): Max retries exceeded with url: /send (Caused by NewConnectionError("HTTPConnection(host='localhost', port=3000): Failed to establish a new connection: [Errno 61] Connection refused"))
+❌ Failed to send to +91 83559 27151: HTTPConnectionPool(host='localhost', port=3000): Max retries exceeded with url: /send (Caused by NewConnectionError("HTTPConnection(host='localhost', port=3000): Failed to establish a new connection: [Errno 61] Connection refused"))
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18
+
+❌ Failed to send to +91 85910 25231: HTTPConnectionPool(host='localhost', port=3000): Max retries exceeded with url: /send (Caused by NewConnectionError("HTTPConnection(host='localhost', port=3000): Failed to establish a new connection: [Errno 61] Connection refused"))
+❌ Failed to send to +91 83559 27151: HTTPConnectionPool(host='localhost', port=3000): Max retries exceeded with url: /send (Caused by NewConnectionError("HTTPConnection(host='localhost', port=3000): Failed to establish a new connection: [Errno 61] Connection refused"))
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18
+
+❌ Failed to send to +91 85910 25231: HTTPConnectionPool(host='localhost', port=3000): Max retries exceeded with url: /send (Caused by NewConnectionError("HTTPConnection(host='localhost', port=3000): Failed to establish a new connection: [Errno 61] Connection refused"))
+❌ Failed to send to +91 83559 27151: HTTPConnectionPool(host='localhost', port=3000): Max retries exceeded with url: /send (Caused by NewConnectionError("HTTPConnection(host='localhost', port=3000): Failed to establish a new connection: [Errno 61] Connection refused"))
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18
+
+❌ Failed to send to +91 85910 25231: HTTPConnectionPool(host='localhost', port=3000): Max retries exceeded with url: /send (Caused by NewConnectionError("HTTPConnection(host='localhost', port=3000): Failed to establish a new connection: [Errno 61] Connection refused"))
+❌ Failed to send to +91 83559 27151: HTTPConnectionPool(host='localhost', port=3000): Max retries exceeded with url: /send (Caused by NewConnectionError("HTTPConnection(host='localhost', port=3000): Failed to establish a new connection: [Errno 61] Connection refused"))
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18
+
+❌ Failed to send to +91 85910 25231: HTTPConnectionPool(host='localhost', port=3000): Max retries exceeded with url: /send (Caused by NewConnectionError("HTTPConnection(host='localhost', port=3000): Failed to establish a new connection: [Errno 61] Connection refused"))
+❌ Failed to send to +91 83559 27151: HTTPConnectionPool(host='localhost', port=3000): Max retries exceeded with url: /send (Caused by NewConnectionError("HTTPConnection(host='localhost', port=3000): Failed to establish a new connection: [Errno 61] Connection refused"))
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18
+
+❌ Failed to send to +91 85910 25231: HTTPConnectionPool(host='localhost', port=3000): Max retries exceeded with url: /send (Caused by NewConnectionError("HTTPConnection(host='localhost', port=3000): Failed to establish a new connection: [Errno 61] Connection refused"))
+❌ Failed to send to +91 83559 27151: HTTPConnectionPool(host='localhost', port=3000): Max retries exceeded with url: /send (Caused by NewConnectionError("HTTPConnection(host='localhost', port=3000): Failed to establish a new connection: [Errno 61] Connection refused"))
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18
+
+❌ Failed to send to +91 85910 25231: HTTPConnectionPool(host='localhost', port=3000): Max retries exceeded with url: /send (Caused by NewConnectionError("HTTPConnection(host='localhost', port=3000): Failed to establish a new connection: [Errno 61] Connection refused"))
+❌ Failed to send to +91 83559 27151: HTTPConnectionPool(host='localhost', port=3000): Max retries exceeded with url: /send (Caused by NewConnectionError("HTTPConnection(host='localhost', port=3000): Failed to establish a new connection: [Errno 61] Connection refused"))
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18
+
+❌ Failed to send to +91 85910 25231: HTTPConnectionPool(host='localhost', port=3000): Max retries exceeded with url: /send (Caused by NewConnectionError("HTTPConnection(host='localhost', port=3000): Failed to establish a new connection: [Errno 61] Connection refused"))
+❌ Failed to send to +91 83559 27151: HTTPConnectionPool(host='localhost', port=3000): Max retries exceeded with url: /send (Caused by NewConnectionError("HTTPConnection(host='localhost', port=3000): Failed to establish a new connection: [Errno 61] Connection refused"))
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18
+
+❌ Failed to fetch patients from API: HTTPConnectionPool(host='localhost', port=8001): Max retries exceeded with url: /patients (Caused by NewConnectionError("HTTPConnection(host='localhost', port=8001): Failed to establish a new connection: [Errno 61] Connection refused"))
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18
+
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18
+
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18
+
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18
+
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18
+
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18
+
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18
+
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18
+
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18
+
+❌ Failed to fetch patients from API: HTTPConnectionPool(host='localhost', port=8001): Max retries exceeded with url: /patients (Caused by NewConnectionError("HTTPConnection(host='localhost', port=8001): Failed to establish a new connection: [Errno 61] Connection refused"))
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18 at 23:14 (alarm: 09:00)
+
+⏰ Not alarm time (09:00), skipping notification.
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18 at 23:15 (alarm: 09:00)
+
+⏰ Not alarm time (09:00), skipping notification.
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18 at 23:16 (alarm: 09:00)
+
+⏰ Not alarm time (09:00), skipping notification.
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18 at 23:17 (alarm: 09:00)
+
+⏰ Not alarm time (09:00), skipping notification.
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18 at 23:18 (alarm: 09:00)
+
+⏰ Not alarm time (09:00), skipping notification.
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18 at 23:19 (alarm: 09:00)
+
+⏰ Not alarm time (09:00), skipping notification.
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18 at 23:20 (alarm: 09:00)
+
+⏰ Not alarm time (09:00), skipping notification.
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18 at 23:21 (alarm: 09:00)
+
+⏰ Not alarm time (09:00), skipping notification.
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18 at 23:22 (alarm: 09:00)
+
+⏰ Not alarm time (09:00), skipping notification.
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18 at 23:23 (alarm: 09:00)
+
+⏰ Not alarm time (09:00), skipping notification.
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18 at 23:24 (alarm: 09:00)
+
+⏰ Not alarm time (09:00), skipping notification.
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18 at 23:25 (alarm: 09:00)
+
+⏰ Not alarm time (09:00), skipping notification.
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18 at 23:26 (alarm: 09:00)
+
+⏰ Not alarm time (09:00), skipping notification.
+/Users/ashwinagarkhed/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+🔍 Checking appointments for 2026-01-18 at 23:27 (alarm: 09:00)
+
+⏰ Not alarm time (09:00), skipping notification.
